@@ -1,279 +1,9 @@
 {
-  "generated_at": "2026-12-31T19:41:43.615007",
+  "generated_at": "2027-01-01T19:39:56.875457",
   "sites": [
     {
       "name": "Carrefour",
       "offers": [
-        {
-          "product_id": "670536",
-          "ean": "7790093521782",
-          "product_name": "Vino tinto Malbec Cafayate 750 ml",
-          "price": 3845.4,
-          "list_price": 6409.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "678467",
-          "ean": "7790093521805",
-          "product_name": "Vino blanco dulce tardío Cafayate 750 ml",
-          "price": 3845.4,
-          "list_price": 6409.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "670542",
-          "ean": "7790093521768",
-          "product_name": "Vino blanco Torrontés Cafayate 750 ml",
-          "price": 3723.0,
-          "list_price": 6205.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "474859",
-          "ean": "7790093095221",
-          "product_name": "Vino tinto Malbec Cafayate 750 ml",
-          "price": 6426.0,
-          "list_price": 10710.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "670543",
-          "ean": "7790093521812",
-          "product_name": "Vino rosé Cafayate 750 ml",
-          "price": 3845.4,
-          "list_price": 6409.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "670539",
-          "ean": "7790093521775",
-          "product_name": "Vino tinto Cabernet Cafayate 750 ml",
-          "price": 3845.4,
-          "list_price": 6409.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "487304",
-          "ean": "7790093095245",
-          "product_name": "Vino blanco Torrentés Cafayate reserva 750 ml",
-          "price": 6426.0,
-          "list_price": 10710.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "728480",
-          "ean": "7790093993169",
-          "product_name": "Vino tinto Cabernet Sauvignon Roble Cafayate 750 ml",
-          "price": 4875.0,
-          "list_price": 8125.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "745749",
-          "ean": "7790093527777",
-          "product_name": "Vino tinto Malbec Cafayate Terroir de Altura 750 ml",
-          "price": 9900.0,
-          "list_price": 16500.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "745747",
-          "ean": "7790093527760",
-          "product_name": "Vino tinto Cabernet Sauvignon Cafayate Terroir de Altura 750 ml",
-          "price": 9900.0,
-          "list_price": 16500.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "474856",
-          "ean": "7790093095238",
-          "product_name": "Vino tinto Cabernet Sauvignon Cafayate 750 ml",
-          "price": 6426.0,
-          "list_price": 10710.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "745751",
-          "ean": "7790093527784",
-          "product_name": "Vino blanco Torrontés Cafayate 750 ml",
-          "price": 9900.0,
-          "list_price": 16500.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "637211",
-          "ean": "7793147570606",
-          "product_name": "Cerveza rubia Schneider 710 ml",
-          "price": 2535.0,
-          "list_price": 4000.0,
-          "discount_pct": 37,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "718180",
-          "ean": "7792410532167",
-          "product_name": "Whisky nacional Blenders pride en botella 750 cc",
-          "price": 7280.0,
-          "list_price": 10400.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "723818",
-          "ean": "77908377",
-          "product_name": "Licor de café al coñac Cusenier petaca 200 cc",
-          "price": 1952.3,
-          "list_price": 2789.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "718185",
-          "ean": "7792410527880",
-          "product_name": "Whisky nacional Doble V en botella 1 lt",
-          "price": 5180.0,
-          "list_price": 7400.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "6757",
-          "ean": "7792410008006",
-          "product_name": "Licor Cusenier dulce de leche700 cc",
-          "price": 5886.3,
-          "list_price": 8409.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "6755",
-          "ean": "7792410008105",
-          "product_name": "Licor Cusenier chocolate 700 cc",
-          "price": 5886.3,
-          "list_price": 8409.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "718183",
-          "ean": "7792410527903",
-          "product_name": "Whisky nacional añejo Hiram walker en botella 750 cc",
-          "price": 5740.0,
-          "list_price": 8200.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "728057",
-          "ean": "7792410533102",
-          "product_name": "Vodka Wyborowa raspebby en botella 700 cc.",
-          "price": 7770.0,
-          "list_price": 11100.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "659558",
-          "ean": "7792410517355",
-          "product_name": "Licor de miel Cusenier mariposa 750 cc",
-          "price": 5180.0,
-          "list_price": 7400.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "779248",
-          "ean": "7792410779722",
-          "product_name": "Licor cacao espresso Cusenier en botella 750 ml",
-          "price": 10920.0,
-          "list_price": 15600.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "741248",
-          "ean": "3012997653104",
-          "product_name": "Brandy napoleon Bardinet 700 cc.",
-          "price": 22750.0,
-          "list_price": 32500.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "738745",
-          "ean": "3147690060703",
-          "product_name": "Gin london dry Gibson en botella 700 cc",
-          "price": 22330.0,
-          "list_price": 31900.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "720049",
-          "ean": "7790260025037",
-          "product_name": "Licor de grappa con miel Mariposa petaca 200 cc",
-          "price": 2170.0,
-          "list_price": 3100.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "143774",
-          "ean": "5000267013602",
-          "product_name": "Whisky Johnnie Walker red label botella 1 lt",
-          "price": 39450.0,
-          "list_price": 52600.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": true
-        },
-        {
-          "product_id": "788170",
-          "ean": "7791540001338",
-          "product_name": "Vodka Smirnoff Ice Tropical lata 473 ml",
-          "price": 3150.0,
-          "list_price": 4200.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": true
-        },
         {
           "product_id": "739956",
           "ean": "7791720037270",
@@ -295,6 +25,16 @@
           "is_new": false
         },
         {
+          "product_id": "670536",
+          "ean": "7790093521782",
+          "product_name": "Vino tinto Malbec Cafayate 750 ml",
+          "price": 3845.4,
+          "list_price": 6409.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "744466",
           "ean": "7791250003400",
           "product_name": "Vodka Smirnoff tamarindo en botella 700 cc",
@@ -305,11 +45,51 @@
           "is_new": false
         },
         {
+          "product_id": "678467",
+          "ean": "7790093521805",
+          "product_name": "Vino blanco dulce tardío Cafayate 750 ml",
+          "price": 3845.4,
+          "list_price": 6409.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "670542",
+          "ean": "7790093521768",
+          "product_name": "Vino blanco Torrontés Cafayate 750 ml",
+          "price": 3723.0,
+          "list_price": 6205.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "653816",
           "ean": "7790290101510",
           "product_name": "Vodka Sernova 700 cc.",
           "price": 8099.4,
           "list_price": 13499.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "474859",
+          "ean": "7790093095221",
+          "product_name": "Vino tinto Malbec Cafayate 750 ml",
+          "price": 6426.0,
+          "list_price": 10710.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "670543",
+          "ean": "7790093521812",
+          "product_name": "Vino rosé Cafayate 750 ml",
+          "price": 3845.4,
+          "list_price": 6409.0,
           "discount_pct": 40,
           "badges": [],
           "is_new": false
@@ -335,11 +115,51 @@
           "is_new": false
         },
         {
+          "product_id": "670539",
+          "ean": "7790093521775",
+          "product_name": "Vino tinto Cabernet Cafayate 750 ml",
+          "price": 3845.4,
+          "list_price": 6409.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "666125",
           "ean": "7790290101527",
           "product_name": "Vodka Sernova wild berries 700 ml",
           "price": 9000.0,
           "list_price": 15000.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "487304",
+          "ean": "7790093095245",
+          "product_name": "Vino blanco Torrentés Cafayate reserva 750 ml",
+          "price": 6426.0,
+          "list_price": 10710.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "745749",
+          "ean": "7790093527777",
+          "product_name": "Vino tinto Malbec Cafayate Terroir de Altura 750 ml",
+          "price": 9900.0,
+          "list_price": 16500.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "745747",
+          "ean": "7790093527760",
+          "product_name": "Vino tinto Cabernet Sauvignon Cafayate Terroir de Altura 750 ml",
+          "price": 9900.0,
+          "list_price": 16500.0,
           "discount_pct": 40,
           "badges": [],
           "is_new": false
@@ -355,11 +175,41 @@
           "is_new": false
         },
         {
+          "product_id": "745751",
+          "ean": "7790093527784",
+          "product_name": "Vino blanco Torrontés Cafayate 750 ml",
+          "price": 9900.0,
+          "list_price": 16500.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "728480",
+          "ean": "7790093993169",
+          "product_name": "Vino tinto Cabernet Sauvignon Roble Cafayate 750 ml",
+          "price": 4875.0,
+          "list_price": 8125.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "685433",
           "ean": "7790290101657",
           "product_name": "Vodka Sernova sweet apple pear 700 cc.",
           "price": 9000.0,
           "list_price": 15000.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "474856",
+          "ean": "7790093095238",
+          "product_name": "Vino tinto Cabernet Sauvignon Cafayate 750 ml",
+          "price": 6426.0,
+          "list_price": 10710.0,
           "discount_pct": 40,
           "badges": [],
           "is_new": false
@@ -375,22 +225,12 @@
           "is_new": false
         },
         {
-          "product_id": "530438",
-          "ean": "7790639002416",
-          "product_name": "Agua mineralizada sin gas Cellier Favaloro 2 lts",
-          "price": 1040.0,
-          "list_price": 1600.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "530768",
-          "ean": "7798113300010",
-          "product_name": "Gaseosa cola Manaos 2,25 lts",
-          "price": 1625.0,
-          "list_price": 2500.0,
-          "discount_pct": 35,
+          "product_id": "637211",
+          "ean": "7793147570606",
+          "product_name": "Cerveza rubia Schneider 710 ml",
+          "price": 2535.0,
+          "list_price": 4000.0,
+          "discount_pct": 37,
           "badges": [],
           "is_new": false
         },
@@ -425,31 +265,11 @@
           "is_new": false
         },
         {
-          "product_id": "530785",
-          "ean": "7798113300041",
-          "product_name": "Gaseosa naranja Manaos 2,25 lts",
-          "price": 1625.0,
-          "list_price": 2500.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "608893",
           "ean": "7791200000626",
           "product_name": "Aperitivo Cynar 750 cc",
           "price": 9229.35,
           "list_price": 14199.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "771534",
-          "ean": "7798113302700",
-          "product_name": "Agua saborizada Cellier naranja pet 1.5 lts",
-          "price": 1300.0,
-          "list_price": 2000.0,
           "discount_pct": 35,
           "badges": [],
           "is_new": false
@@ -575,6 +395,26 @@
           "is_new": false
         },
         {
+          "product_id": "718185",
+          "ean": "7792410527880",
+          "product_name": "Whisky nacional Doble V en botella 1 lt",
+          "price": 5180.0,
+          "list_price": 7400.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "718180",
+          "ean": "7792410532167",
+          "product_name": "Whisky nacional Blenders pride en botella 750 cc",
+          "price": 7280.0,
+          "list_price": 10400.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "732329",
           "ean": "7790290101756",
           "product_name": "Gin Spirito blu en botella 700 cc.",
@@ -585,11 +425,81 @@
           "is_new": false
         },
         {
+          "product_id": "723818",
+          "ean": "77908377",
+          "product_name": "Licor de café al coñac Cusenier petaca 200 cc",
+          "price": 1952.3,
+          "list_price": 2789.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "6757",
+          "ean": "7792410008006",
+          "product_name": "Licor Cusenier dulce de leche700 cc",
+          "price": 5886.3,
+          "list_price": 8409.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "718183",
+          "ean": "7792410527903",
+          "product_name": "Whisky nacional añejo Hiram walker en botella 750 cc",
+          "price": 5740.0,
+          "list_price": 8200.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "6755",
+          "ean": "7792410008105",
+          "product_name": "Licor Cusenier chocolate 700 cc",
+          "price": 5886.3,
+          "list_price": 8409.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "738745",
+          "ean": "3147690060703",
+          "product_name": "Gin london dry Gibson en botella 700 cc",
+          "price": 22330.0,
+          "list_price": 31900.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "728057",
+          "ean": "7792410533102",
+          "product_name": "Vodka Wyborowa raspebby en botella 700 cc.",
+          "price": 7770.0,
+          "list_price": 11100.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "662172",
           "ean": "5010314048907",
           "product_name": "Whisky The macallan fine oak 700 cc",
           "price": 224000.0,
           "list_price": 320000.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "659558",
+          "ean": "7792410517355",
+          "product_name": "Licor de miel Cusenier mariposa 750 cc",
+          "price": 5180.0,
+          "list_price": 7400.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -615,6 +525,36 @@
           "is_new": false
         },
         {
+          "product_id": "779248",
+          "ean": "7792410779722",
+          "product_name": "Licor cacao espresso Cusenier en botella 750 ml",
+          "price": 10920.0,
+          "list_price": 15600.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "741248",
+          "ean": "3012997653104",
+          "product_name": "Brandy napoleon Bardinet 700 cc.",
+          "price": 22750.0,
+          "list_price": 32500.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "720049",
+          "ean": "7790260025037",
+          "product_name": "Licor de grappa con miel Mariposa petaca 200 cc",
+          "price": 2170.0,
+          "list_price": 3100.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "428907",
           "ean": "8009460000119",
           "product_name": "Grappa Bianca candolini 1 l",
@@ -628,26 +568,6 @@
           "product_id": "759482",
           "ean": "7790950147926",
           "product_name": "Aperitivo sin alcohol Gancia americano 0% en lata 473 ml",
-          "price": 2390.0,
-          "list_price": 3250.0,
-          "discount_pct": 26,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "6650",
-          "ean": "7790950000160",
-          "product_name": "Aperitivo americano Gancia en botella 950 ml",
-          "price": 7890.0,
-          "list_price": 10599.0,
-          "discount_pct": 26,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "692005",
-          "ean": "7790950142921",
-          "product_name": "Aperitivo con alcohol Gancia con lima limón 473 cc.",
           "price": 2390.0,
           "list_price": 3250.0,
           "discount_pct": 26,
@@ -705,6 +625,16 @@
           "is_new": false
         },
         {
+          "product_id": "555502",
+          "ean": "7791250001345",
+          "product_name": "Vodka Smirnoff 700 cc",
+          "price": 9224.25,
+          "list_price": 12299.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "784842",
           "ean": "7791200200880",
           "product_name": "Vodka Skyy Infusions Jungle botella 700 ml",
@@ -745,16 +675,6 @@
           "is_new": false
         },
         {
-          "product_id": "721468",
-          "ean": "7790639003475",
-          "product_name": "Gaseosa naranja Cunnington classic pet 2,25 lts",
-          "price": 2175.0,
-          "list_price": 2900.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "684152",
           "ean": "7791250003110",
           "product_name": "Vodka Smirnoff ice original lata 473 cc.",
@@ -770,16 +690,6 @@
           "product_name": "Gin Gordon's 700 cc",
           "price": 14624.25,
           "list_price": 19499.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "555502",
-          "ean": "7791250001345",
-          "product_name": "Vodka Smirnoff 700 cc",
-          "price": 9224.25,
-          "list_price": 12299.0,
           "discount_pct": 25,
           "badges": [],
           "is_new": false
@@ -835,11 +745,21 @@
           "is_new": false
         },
         {
-          "product_id": "6725",
-          "ean": "5000267014005",
-          "product_name": "Whisky Johnnie Walker red label botella 750 ml",
-          "price": 33138.75,
-          "list_price": 44185.0,
+          "product_id": "143774",
+          "ean": "5000267013602",
+          "product_name": "Whisky Johnnie Walker red label botella 1 lt",
+          "price": 39450.0,
+          "list_price": 52600.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "789464",
+          "ean": "7791250802140",
+          "product_name": "Vodka Smirnoff Raspberry Emotive botella 700 ml",
+          "price": 11246.25,
+          "list_price": 14995.0,
           "discount_pct": 25,
           "badges": [],
           "is_new": false
@@ -885,21 +805,11 @@
           "is_new": false
         },
         {
-          "product_id": "18764",
-          "ean": "5000267024011",
-          "product_name": "Whisky Johnnie Walker black label botella 750 ml",
-          "price": 61799.25,
-          "list_price": 82399.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "789464",
-          "ean": "7791250802140",
-          "product_name": "Vodka Smirnoff Raspberry Emotive botella 700 ml",
-          "price": 11246.25,
-          "list_price": 14995.0,
+          "product_id": "788170",
+          "ean": "7791540001338",
+          "product_name": "Vodka Smirnoff Ice Tropical lata 473 ml",
+          "price": 3150.0,
+          "list_price": 4200.0,
           "discount_pct": 25,
           "badges": [],
           "is_new": false
@@ -920,6 +830,16 @@
           "product_name": "Gin Tanqueray sevilla 700 cc",
           "price": 34574.25,
           "list_price": 46099.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "18764",
+          "ean": "5000267024011",
+          "product_name": "Whisky Johnnie Walker black label botella 750 ml",
+          "price": 61799.25,
+          "list_price": 82399.0,
           "discount_pct": 25,
           "badges": [],
           "is_new": false
@@ -1275,16 +1195,6 @@
           "is_new": false
         },
         {
-          "product_id": "386029",
-          "ean": "7792170042005",
-          "product_name": "Bebida isotónica Gatorade Manzana 500 ml",
-          "price": 1800.0,
-          "list_price": 2250.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "773774",
           "ean": "7791813434023",
           "product_name": "Bebida isotónica Gatorade Zero sabor mora 400 ml",
@@ -1375,6 +1285,16 @@
           "is_new": false
         },
         {
+          "product_id": "386029",
+          "ean": "7792170042005",
+          "product_name": "Bebida isotónica Gatorade Manzana 500 ml",
+          "price": 1800.0,
+          "list_price": 2250.0,
+          "discount_pct": 20,
+          "badges": [],
+          "is_new": false
+        },
+        {
           "product_id": "577663",
           "ean": "7792170052264",
           "product_name": "Bebida isotónica Gatorade Cool Blue 750 ml",
@@ -1425,16 +1345,6 @@
           "is_new": false
         },
         {
-          "product_id": "673466",
-          "ean": "7790950141610",
-          "product_name": "Aperitivo sin alcohol Pomelo Terma Cero 1,35 lts",
-          "price": 2490.0,
-          "list_price": 3000.0,
-          "discount_pct": 17,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "591722",
           "ean": "7790950133325",
           "product_name": "Aperitivo sin alcohol Serrano Terma Cero 1,35 lts",
@@ -1450,16 +1360,6 @@
           "product_name": "Aperitivo sin alcohol Pomelo Terma sin azúcar 1,35 lts",
           "price": 2490.0,
           "list_price": 2999.0,
-          "discount_pct": 17,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "673465",
-          "ean": "7790950141030",
-          "product_name": "Aperitivo sin alcohol Patagónico Terma Cero 1,35 lts",
-          "price": 2490.0,
-          "list_price": 3000.0,
           "discount_pct": 17,
           "badges": [],
           "is_new": false
@@ -1515,29 +1415,9 @@
           "is_new": false
         },
         {
-          "product_id": "591725",
-          "ean": "7790950133257",
-          "product_name": "Aperitivo sin alcohol Pomelo Terma 1,35 lts",
-          "price": 2490.0,
-          "list_price": 2999.0,
-          "discount_pct": 17,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "591719",
           "ean": "7790950133318",
           "product_name": "Aperitivo sin alcohol Serrano Terma 1,3 lts",
-          "price": 2490.0,
-          "list_price": 2999.0,
-          "discount_pct": 17,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "591715",
-          "ean": "7790950133271",
-          "product_name": "Aperitivo sin alcohol Limón Terma 1,35 lts",
           "price": 2490.0,
           "list_price": 2999.0,
           "discount_pct": 17,
@@ -1570,16 +1450,6 @@
           "product_name": "Cerveza negra Stella Artois Noire 473 ml",
           "price": 3646.0,
           "list_price": 4289.0,
-          "discount_pct": 15,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "530337",
-          "ean": "7791813420385",
-          "product_name": "Gaseosa pomelo Paso de los Toros 500 ml",
-          "price": 1785.0,
-          "list_price": 2100.0,
           "discount_pct": 15,
           "badges": [],
           "is_new": false
@@ -1625,16 +1495,6 @@
           "is_new": false
         },
         {
-          "product_id": "590067",
-          "ean": "7790895009228",
-          "product_name": "Agua saborizada Aquarius pomelo 600 ml",
-          "price": 1870.0,
-          "list_price": 2200.0,
-          "discount_pct": 15,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "787172",
           "ean": "7790895651779",
           "product_name": "Agua saborizada sin gas Aquarius sabor frutos rojos 600 ml",
@@ -1655,9 +1515,9 @@
           "is_new": false
         },
         {
-          "product_id": "590070",
-          "ean": "7790895009242",
-          "product_name": "Agua saborizada Aquarius pomelo rosado 600 ml",
+          "product_id": "590067",
+          "ean": "7790895009228",
+          "product_name": "Agua saborizada Aquarius pomelo 600 ml",
           "price": 1870.0,
           "list_price": 2200.0,
           "discount_pct": 15,
@@ -1670,6 +1530,16 @@
           "product_name": "Agua Mineralizada Benedictino Sin Gas 600 ml",
           "price": 1700.0,
           "list_price": 2000.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "590070",
+          "ean": "7790895009242",
+          "product_name": "Agua saborizada Aquarius pomelo rosado 600 ml",
+          "price": 1870.0,
+          "list_price": 2200.0,
           "discount_pct": 15,
           "badges": [],
           "is_new": false
@@ -1951,13 +1821,285 @@
       "name": "Vea",
       "offers": [
         {
-          "product_id": "411882",
-          "ean": "7792798014026",
-          "product_name": "cerveza MICHELOB Gluten Free 473cc 6un -",
+          "product_id": "4234",
+          "ean": "7792798012947",
+          "product_name": "Cerveza Quilmes Clásica Lata 473mlx6",
+          "price": 16690.0,
+          "list_price": 1379339.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "313287",
+          "ean": "7792798009107",
+          "product_name": "Cerveza Sin Alcohol 473 Cc Quilmes",
+          "price": 2190.0,
+          "list_price": 180992.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "Hasta 40% off en cervezas 0.0 seleccioandas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "3235",
+          "ean": "7793147009199",
+          "product_name": "Cerveza Heineken 473 Ml",
+          "price": 4490.0,
+          "list_price": 371074.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "93",
+          "ean": "7793147009137",
+          "product_name": "Cerveza Heineken 330 Ml",
+          "price": 4790.0,
+          "list_price": 395868.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "402506",
+          "ean": "7792798013357",
+          "product_name": "Cerveza Rubia 710 Cc Budweiser",
+          "price": 4390.0,
+          "list_price": 362810.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "262827",
+          "ean": "7792798010592",
+          "product_name": "cerveza STELLA ARTOIS Rubia 473cc 6un -",
+          "price": 25690.0,
+          "list_price": 2123141.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas",
+            "Hasta 30% off en productos seleccionados",
+            "Mira que Golazo!, Hasta 50% off en Stella+Lays"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "402508",
+          "ean": "7792798013531",
+          "product_name": "Cerveza Rubia 710ml X 4u Budweiser",
+          "price": 17690.0,
+          "list_price": 1461983.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "279079",
+          "ean": "7792798002788",
+          "product_name": "cerveza ANDES ORIGEN Ipa 473cc - PCK-6-u",
+          "price": 22490.0,
+          "list_price": 1858678.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen",
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "279077",
+          "ean": "7792798002726",
+          "product_name": "Cerveza Ipa Andina 473 Cc Andes",
+          "price": 3690.0,
+          "list_price": 304959.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "259837",
+          "ean": "7792798001712",
+          "product_name": "cerveza ANDES ORIGEN Rubia 473cc 6un - P",
+          "price": 21190.0,
+          "list_price": 1751240.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen",
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "40055",
+          "ean": "7792798010615",
+          "product_name": "Cerveza Rubia 473 Cc Stella Artois",
+          "price": 4390.0,
+          "list_price": 362810.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 30% off en productos seleccionados",
+            "Mira que Golazo!, Hasta 50% off en Stella+Lays"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "1361825",
+          "ean": "7792798014750",
+          "product_name": "cerveza CORONA Rubia 473cc sixpack - LAT",
+          "price": 29990.0,
+          "list_price": 2478512.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas",
+            "Hasta 35% off en Corona 0.0 seleccionada"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "394371",
+          "ean": "7792798013395",
+          "product_name": "Cerveza Quilmes Ipa 473cc Sixpack",
+          "price": 16790.0,
+          "list_price": 1387603.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "313285",
+          "ean": "7792798009114",
+          "product_name": "cerveza QUILMES 0% 473cc sixpack - PCK-6",
+          "price": 13290.0,
+          "list_price": 1098347.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "Hasta 2do al 70% en Almacén y Bebidas",
+            "Hasta 40% off en cervezas 0.0 seleccioandas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "271109",
+          "ean": "7792798992317",
+          "product_name": "Cerveza Roja 473 Cc Andes",
+          "price": 3690.0,
+          "list_price": 304959.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "259849",
+          "ean": "7792798999866",
+          "product_name": "Cerveza Rubia 473 Cc Andes",
+          "price": 3490.0,
+          "list_price": 288430.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "40253",
+          "ean": "7792798001323",
+          "product_name": "Cerveza Quilmes Stout 473cc Sixpack",
+          "price": 16790.0,
+          "list_price": 1387603.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "413100",
+          "ean": "7792798014163",
+          "product_name": "cerveza ANDES ORIGEN Rubia 710cc 4un - P",
           "price": 19690.0,
           "list_price": 1627273.0,
           "discount_pct": 0,
           "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "410216",
+          "ean": "7792798014156",
+          "product_name": "cerveza ANDES ORIGEN RUBIA 710cc - LAT-7",
+          "price": 4890.0,
+          "list_price": 404132.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "271114",
+          "ean": "7792798002337",
+          "product_name": "cerveza ANDES ORIGEN Roja 473cc 6un - PC",
+          "price": 22490.0,
+          "list_price": 1858678.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen",
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "271111",
+          "ean": "7792798002320",
+          "product_name": "Cerveza Negra 473 Cc Andes",
+          "price": 3690.0,
+          "list_price": 304959.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen"
+          ],
+          "is_new": true
+        },
+        {
+          "product_id": "271116",
+          "ean": "7792798002344",
+          "product_name": "cerveza ANDES ORIGEN Negra 473cc 6un - P",
+          "price": 22490.0,
+          "list_price": 1858678.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "3x2 en cervezas seleccionadas Andes Origen",
             "Hasta 2do al 70% en Almacén y Bebidas"
           ],
           "is_new": true
@@ -2141,18 +2283,6 @@
           "product_name": "Gaseosa 7 Up Sin Azucar 1.5lt",
           "price": 3990.0,
           "list_price": 329752.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "30565",
-          "ean": "7790895064166",
-          "product_name": "Sprite Zero Lima-limón 2,25 Lt",
-          "price": 5990.0,
-          "list_price": 495041.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -2364,6 +2494,18 @@
           "is_new": false
         },
         {
+          "product_id": "30565",
+          "ean": "7790895064166",
+          "product_name": "Sprite Zero Lima-limón 2,25 Lt",
+          "price": 5990.0,
+          "list_price": 495041.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "23393",
           "ean": "7792798003716",
           "product_name": "Cerveza Rubia 710ml Corona",
@@ -2425,6 +2567,22 @@
           "is_new": false
         },
         {
+          "product_id": "410196",
+          "ean": "7792798013494",
+          "product_name": "cerveza STELLA ARTOIS 0.0% 473cc sixpack",
+          "price": 20990.0,
+          "list_price": 1734711.0,
+          "discount_pct": 0,
+          "badges": [
+            "2X1 en cervezas seleccionadas",
+            "Hasta 2do al 70% en Almacén y Bebidas",
+            "Hasta 30% off en productos seleccionados",
+            "Hasta 40% off en cervezas 0.0 seleccioandas",
+            "Mira que Golazo!, Hasta 50% off en Stella+Lays"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "393489",
           "ean": "7798074864910",
           "product_name": "Espumante Salentein Brut Nature 750 Ml",
@@ -2454,6 +2612,18 @@
           "product_name": "Cerveza Vera Ipa 730 Ml Patagonia",
           "price": 7590.0,
           "list_price": 627273.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
+          "product_id": "301282",
+          "ean": "7793147573720",
+          "product_name": "Cerveza Imperial Golden 1 L",
+          "price": 5990.0,
+          "list_price": 495041.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -2557,6 +2727,18 @@
           "is_new": false
         },
         {
+          "product_id": "17921",
+          "ean": "7793147570866",
+          "product_name": "Cerveza Pilsner 473 Cc Grolsch",
+          "price": 4290.0,
+          "list_price": 354545.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "16912",
           "ean": "7790240042108",
           "product_name": "Vino Alma Mora Malbec 750cc",
@@ -2617,39 +2799,11 @@
           "is_new": false
         },
         {
-          "product_id": "410196",
-          "ean": "7792798013494",
-          "product_name": "cerveza STELLA ARTOIS 0.0% 473cc sixpack",
-          "price": 20990.0,
-          "list_price": 1734711.0,
-          "discount_pct": 0,
-          "badges": [
-            "2X1 en cervezas seleccionadas",
-            "Hasta 2do al 70% en Almacén y Bebidas",
-            "Hasta 30% off en productos seleccionados",
-            "Hasta 40% off en cervezas 0.0 seleccioandas",
-            "Mira que Golazo!, Hasta 50% off en Stella+Lays"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "410013",
           "ean": "7792798013982",
           "product_name": "cerveza STELLA ARTOIS  Rubia 710cc 4un -",
           "price": 25390.0,
           "list_price": 2098347.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "397383",
-          "ean": "7792798013678",
-          "product_name": "cerveza QUILMES Ipa 1lt Ret - BOT-1000-m",
-          "price": 4790.0,
-          "list_price": 395868.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -2794,18 +2948,6 @@
           "product_name": "Cerveza Antares Caravana 473 Ml",
           "price": 4890.0,
           "list_price": 404132.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "301282",
-          "ean": "7793147573720",
-          "product_name": "Cerveza Imperial Golden 1 L",
-          "price": 5990.0,
-          "list_price": 495041.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -3563,18 +3705,6 @@
           "is_new": false
         },
         {
-          "product_id": "21399",
-          "ean": "7792170042258",
-          "product_name": "Isotónica Gatorade Cool Blue Botella 500mlx1",
-          "price": 2190.0,
-          "list_price": 180992.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "18081",
           "ean": "7790950133288",
           "product_name": "Beb. Hierb. Terma Limon C. 1.35lt",
@@ -3707,6 +3837,18 @@
           "is_new": false
         },
         {
+          "product_id": "411882",
+          "ean": "7792798014026",
+          "product_name": "cerveza MICHELOB Gluten Free 473cc 6un -",
+          "price": 19690.0,
+          "list_price": 1627273.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "411721",
           "ean": "7791728247817",
           "product_name": "Vino Blanco Sauvignon Blanc 750 Cc Santa Julia",
@@ -3796,6 +3938,18 @@
           "product_name": "Espumante Salentein Blanc De Blancs 750 Ml",
           "price": 20190.0,
           "list_price": 1668595.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
+          "product_id": "392249",
+          "ean": "7798074864798",
+          "product_name": "Vino Portillo Cabernet Sauvignon 750 Ml",
+          "price": 7190.0,
+          "list_price": 594215.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -3959,6 +4113,18 @@
           "is_new": false
         },
         {
+          "product_id": "45883",
+          "ean": "7791250001567",
+          "product_name": "Espumante Navarro Correas Nature 750cc",
+          "price": 14990.0,
+          "list_price": 1238843.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "45793",
           "ean": "7791843009093",
           "product_name": "Vino Tinto Cabernet Sauvignon 1125 Cc Nampe",
@@ -4079,6 +4245,18 @@
           "is_new": false
         },
         {
+          "product_id": "21399",
+          "ean": "7792170042258",
+          "product_name": "Isotónica Gatorade Cool Blue Botella 500mlx1",
+          "price": 2190.0,
+          "list_price": 180992.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "16908",
           "ean": "7790240042085",
           "product_name": "Vino Tinto Alma Mora Cabernet Sauvignon 750 Cc",
@@ -4096,6 +4274,18 @@
           "product_name": "Vodka Smirnoff Raspberry 700 Ml",
           "price": 14290.0,
           "list_price": 1180992.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
+          "product_id": "10036",
+          "ean": "7798074869311",
+          "product_name": "Vino Tinto Malbec Numina 750 Cc Salentein",
+          "price": 23290.0,
+          "list_price": 1924793.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -4259,18 +4449,6 @@
           "is_new": false
         },
         {
-          "product_id": "392249",
-          "ean": "7798074864798",
-          "product_name": "Vino Portillo Cabernet Sauvignon 750 Ml",
-          "price": 7190.0,
-          "list_price": 594215.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "355209",
           "ean": "7791203003365",
           "product_name": "Vino Blanco Chardonnay 750 Cc La Linda",
@@ -4343,6 +4521,18 @@
           "is_new": false
         },
         {
+          "product_id": "277944",
+          "ean": "7799155000449",
+          "product_name": "Saborizada Levite Naranja 500cc",
+          "price": 2290.0,
+          "list_price": 189256.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "243121",
           "ean": "7791540047862",
           "product_name": "Vino Tinto Malbec 750 Cc Dada",
@@ -4372,18 +4562,6 @@
           "product_name": "Vino Trapiche Reserva Malbec 750cc",
           "price": 12690.0,
           "list_price": 1048760.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "45883",
-          "ean": "7791250001567",
-          "product_name": "Espumante Navarro Correas Nature 750cc",
-          "price": 14990.0,
-          "list_price": 1238843.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -4427,18 +4605,6 @@
           "is_new": false
         },
         {
-          "product_id": "12778",
-          "ean": "7791203000142",
-          "product_name": "Vino Tinto Luigi Bosca Malbec 750 Cc",
-          "price": 31300.0,
-          "list_price": 2586777.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "12363",
           "ean": "7791250001857",
           "product_name": "Vodka Sabor Manzana 700 Ml Smirnoff",
@@ -4468,18 +4634,6 @@
           "product_name": "Vino Tinto Malbec 750 Ml Las Perdices",
           "price": 12390.0,
           "list_price": 1023967.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "10036",
-          "ean": "7798074869311",
-          "product_name": "Vino Tinto Malbec Numina 750 Cc Salentein",
-          "price": 23290.0,
-          "list_price": 1924793.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -4528,6 +4682,18 @@
           "product_name": "Vino Tinto Alaris Malbec 750 Cc",
           "price": 5990.0,
           "list_price": 495041.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
+          "product_id": "4204",
+          "ean": "5000267125046",
+          "product_name": "Whisky Johnnie Walker Black Label 1000ml",
+          "price": 99790.0,
+          "list_price": 8247107.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -4703,6 +4869,18 @@
           "is_new": false
         },
         {
+          "product_id": "392253",
+          "ean": "7798074864835",
+          "product_name": "Vino Portillo Merlot",
+          "price": 7190.0,
+          "list_price": 594215.0,
+          "discount_pct": 0,
+          "badges": [
+            "Hasta 2do al 70% en Almacén y Bebidas"
+          ],
+          "is_new": false
+        },
+        {
           "product_id": "388715",
           "ean": "7791203003358",
           "product_name": "Vino La Linda Red Blend 750cc",
@@ -4847,18 +5025,6 @@
           "is_new": false
         },
         {
-          "product_id": "277944",
-          "ean": "7799155000449",
-          "product_name": "Saborizada Levite Naranja 500cc",
-          "price": 2290.0,
-          "list_price": 189256.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "42489",
           "ean": "5000267116419",
           "product_name": "Whisky Johnnie Walker Double Black 750 Ml",
@@ -4900,18 +5066,6 @@
           "product_name": "Vino Tinto Cabernet 750 Cc Escorihuela Gascon",
           "price": 8590.0,
           "list_price": 709917.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
-          "product_id": "4204",
-          "ean": "5000267125046",
-          "product_name": "Whisky Johnnie Walker Black Label 1000ml",
-          "price": 99790.0,
-          "list_price": 8247107.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -5015,18 +5169,6 @@
           "is_new": false
         },
         {
-          "product_id": "392253",
-          "ean": "7798074864835",
-          "product_name": "Vino Portillo Merlot",
-          "price": 7190.0,
-          "list_price": 594215.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "333403",
           "ean": "7798123971309",
           "product_name": "Vino Malbec 750 Ml Partridge",
@@ -5087,9 +5229,9 @@
           "is_new": false
         },
         {
-          "product_id": "38902",
-          "ean": "7798141877065",
-          "product_name": "Vino La Celia Reserva Malbec 750cc",
+          "product_id": "38930",
+          "ean": "7798141877096",
+          "product_name": "Vino La Celia Reserva Malbec Cabernet Franc 750cc",
           "price": 11590.0,
           "list_price": 957851.0,
           "discount_pct": 0,
@@ -5099,11 +5241,11 @@
           "is_new": false
         },
         {
-          "product_id": "11464",
-          "ean": "7798123970111",
-          "product_name": "Vino Tinto Cabernet Sauvignon 750 Cc Las Perdices",
-          "price": 12390.0,
-          "list_price": 1023967.0,
+          "product_id": "38902",
+          "ean": "7798141877065",
+          "product_name": "Vino La Celia Reserva Malbec 750cc",
+          "price": 11590.0,
+          "list_price": 957851.0,
           "discount_pct": 0,
           "badges": [
             "Hasta 2do al 70% en Almacén y Bebidas"
@@ -5243,18 +5385,6 @@
           "is_new": false
         },
         {
-          "product_id": "38930",
-          "ean": "7798141877096",
-          "product_name": "Vino La Celia Reserva Malbec Cabernet Franc 750cc",
-          "price": 11590.0,
-          "list_price": 957851.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
-        },
-        {
           "product_id": "33481",
           "ean": "7798039599390",
           "product_name": "Casillero Del Diablo Malbec X 750 Cc",
@@ -5373,18 +5503,6 @@
             "Hasta 2do al 70% en Almacén y Bebidas"
           ],
           "is_new": false
-        },
-        {
-          "product_id": "17921",
-          "ean": "7793147570866",
-          "product_name": "Cerveza Pilsner 473 Cc Grolsch",
-          "price": 4290.0,
-          "list_price": 354545.0,
-          "discount_pct": 0,
-          "badges": [
-            "Hasta 2do al 70% en Almacén y Bebidas"
-          ],
-          "is_new": false
         }
       ],
       "source_warning": null
@@ -5392,6 +5510,706 @@
     {
       "name": "Día",
       "offers": [
+        {
+          "product_id": "14828",
+          "ean": "7630040411011",
+          "product_name": "Vermouth Rosso Martini 995 Ml.",
+          "price": 7990.0,
+          "list_price": 11350.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "298989",
+          "ean": "7792319972774",
+          "product_name": "Vino Reserva Malbec Norton 750 Ml.",
+          "price": 9990.0,
+          "list_price": 14150.0,
+          "discount_pct": 29,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "215216",
+          "ean": "6001495062508",
+          "product_name": "Licor Amarula 750 Ml.",
+          "price": 29990.0,
+          "list_price": 41990.0,
+          "discount_pct": 29,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "299892",
+          "ean": "7794450090492",
+          "product_name": "Vino Malbec Cabernet DV Catena 750 Ml.",
+          "price": 16990.0,
+          "list_price": 23700.0,
+          "discount_pct": 28,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "180721",
+          "ean": "7794450000781",
+          "product_name": "Vino Tinto Alamos Malbec 750 Ml.",
+          "price": 8290.0,
+          "list_price": 11265.0,
+          "discount_pct": 26,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314051",
+          "ean": "7790950148848",
+          "product_name": "Aperitivo Red Berries Dr Lemon 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "272640",
+          "ean": "7790950202816",
+          "product_name": "Dr. Lemon Limón lata 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314050",
+          "ean": "7790950807271",
+          "product_name": "Aperitivo Green Apple Dr Lemon 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "297871",
+          "ean": "7790950144055",
+          "product_name": "Dr Lemon Mojito 5% 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "290203",
+          "ean": "7790950140859",
+          "product_name": "Vodka Dr Lemon Pomelo 5% 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "244211",
+          "ean": "7790950202823",
+          "product_name": "Vodka Dr. Lemon en lata 473 ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "299054",
+          "ean": "7791843023471",
+          "product_name": "Vino Malbec Chacabuco 750 Ml.",
+          "price": 3982.0,
+          "list_price": 5309.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313289",
+          "ean": "7794450008275",
+          "product_name": "Vino Tinto Malbec Angelica Zapata Catena Zapata 75O Ml.",
+          "price": 34790.0,
+          "list_price": 46100.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "297869",
+          "ean": "7790950144758",
+          "product_name": "Dr Lemon Gin Tonic 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "294260",
+          "ean": "7790950145274",
+          "product_name": "Tropical Gin 5% Dr Lemon 473 Ml.",
+          "price": 2287.0,
+          "list_price": 3050.0,
+          "discount_pct": 25,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "135204",
+          "ean": "5011013100132",
+          "product_name": "Licor Baileys Irish Cream 750 Ml.",
+          "price": 35990.0,
+          "list_price": 47145.0,
+          "discount_pct": 24,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313288",
+          "ean": "7794450090096",
+          "product_name": "Vino Malbec Dv Catena Catena Zapata 750 Ml.",
+          "price": 24990.0,
+          "list_price": 32500.0,
+          "discount_pct": 23,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "295541",
+          "ean": "7792319972224",
+          "product_name": "Vino Blanco Dulce Cosecha Tardia Norton 750 Ml.",
+          "price": 5590.0,
+          "list_price": 7190.0,
+          "discount_pct": 22,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "295520",
+          "ean": "7792319972248",
+          "product_name": "Vino Rosado Dulce Cosecha Tardia 750 Ml.",
+          "price": 5590.0,
+          "list_price": 7190.0,
+          "discount_pct": 22,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "284662",
+          "ean": "7794450088581",
+          "product_name": "Vino Tinto Saint Felicien Malbec 750 Ml.",
+          "price": 13590.0,
+          "list_price": 17400.0,
+          "discount_pct": 22,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "221641",
+          "ean": "7792319972231",
+          "product_name": "Vino Tinto Cosecha Tardía Norton 750 ml.",
+          "price": 5590.0,
+          "list_price": 7190.0,
+          "discount_pct": 22,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "311924",
+          "ean": "7798353194721",
+          "product_name": "Vino Tinto Malbec Perro Callejero 750 Ml.",
+          "price": 7990.0,
+          "list_price": 10300.0,
+          "discount_pct": 22,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "14830",
+          "ean": "7790950000160",
+          "product_name": "Aperitivo Americano Gancia 950 ml.",
+          "price": 8990.0,
+          "list_price": 11350.0,
+          "discount_pct": 21,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "218145",
+          "ean": "7791843009116",
+          "product_name": "Vino Malbec Nampe 1,125 Lt.",
+          "price": 3990.0,
+          "list_price": 5020.0,
+          "discount_pct": 21,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "146113",
+          "ean": "7790070760876",
+          "product_name": "Vino Malbec Nieto Senetiner 750 Ml.",
+          "price": 12990.0,
+          "list_price": 16450.0,
+          "discount_pct": 21,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314968",
+          "ean": "88004146689",
+          "product_name": "Whisky Fireball 750 Ml.",
+          "price": 24990.0,
+          "list_price": 31500.0,
+          "discount_pct": 21,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "131815",
+          "ean": "7790139002879",
+          "product_name": "Aperitivo Fernet 1882 750 ml.",
+          "price": 10280.0,
+          "list_price": 12850.0,
+          "discount_pct": 20,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "284580",
+          "ean": "7794450000149",
+          "product_name": "Vino Tinto Nicasia Vineyards Malbec 750 Ml.",
+          "price": 10990.0,
+          "list_price": 13725.0,
+          "discount_pct": 20,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "284581",
+          "ean": "7794450000156",
+          "product_name": "Vino Tinto Nicasia Cabernet Franc 750 Ml.",
+          "price": 10990.0,
+          "list_price": 13725.0,
+          "discount_pct": 20,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "5609",
+          "ean": "7790984004981",
+          "product_name": "Vino Tinto Malbec Muñeco Rebelde 750 Ml.",
+          "price": 3990.0,
+          "list_price": 4962.0,
+          "discount_pct": 20,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "46836",
+          "ean": "7791843008294",
+          "product_name": "Vino Tinto Viñas de Balbo Borgoña 1,25 Lt.",
+          "price": 2990.0,
+          "list_price": 3700.0,
+          "discount_pct": 19,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "223459",
+          "ean": "7791843008317",
+          "product_name": "Vino Blanco Viñas de Balbo Chablis 1,25 Lt.",
+          "price": 2990.0,
+          "list_price": 3700.0,
+          "discount_pct": 19,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "172875",
+          "ean": "7793440002293",
+          "product_name": "Vino Blanco Emilia Nieto Senetiner Dulce Natural 750 Ml.",
+          "price": 7990.0,
+          "list_price": 9700.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "312914",
+          "ean": "7790070760739",
+          "product_name": "Vino Malbec Rose Emilia 750 Ml.",
+          "price": 7990.0,
+          "list_price": 9700.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "128829",
+          "ean": "7790070760722",
+          "product_name": "Vino Tinto Emilia Nieto Senetiner Malbec 750 ml.",
+          "price": 7990.0,
+          "list_price": 9700.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314700",
+          "ean": "7794450948694",
+          "product_name": "Vino Tinto Red Blend Historico Nicasia 750 Ml.",
+          "price": 15690.0,
+          "list_price": 19103.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "172874",
+          "ean": "7790070760760",
+          "product_name": "Vino Tinto Emilia Nieto Senetiner Cabernet Sauvignon 750 ml.",
+          "price": 7990.0,
+          "list_price": 9700.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "296974",
+          "ean": "7790070760821",
+          "product_name": "Vino Malbec Nieto Senetiner 750 Ml.",
+          "price": 10390.0,
+          "list_price": 12700.0,
+          "discount_pct": 18,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "296967",
+          "ean": "7790070760623",
+          "product_name": "Vino Blanco Dulce Natural Benjamin Nieto 750 Ml.",
+          "price": 5990.0,
+          "list_price": 7200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "138022",
+          "ean": "7790070760579",
+          "product_name": "Vino Malbec Benjamin Nieto Senetiner 750 Ml.",
+          "price": 5990.0,
+          "list_price": 7200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "296973",
+          "ean": "7790070760555",
+          "product_name": "Vino Chardonnay Benjamin Nieto Senetiner 750 Ml",
+          "price": 5990.0,
+          "list_price": 7200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "296968",
+          "ean": "7790070760630",
+          "product_name": "Vino Rosado Benjamin Nieto Senetiner 750 Ml.",
+          "price": 5990.0,
+          "list_price": 7200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "86367",
+          "ean": "7790070760562",
+          "product_name": "Vino Cabernet Sauvignon Benjamin Nieto Senetiner 750 Ml.",
+          "price": 5990.0,
+          "list_price": 7200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313124",
+          "ean": "7798074865931",
+          "product_name": "Vino Cabernet Franc Malbec Barrel Blend Salentein 750 Ml.",
+          "price": 9350.0,
+          "list_price": 11300.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "267846",
+          "ean": "7798108833950",
+          "product_name": "Vino Tinto Malbec Callia 750 Ml.",
+          "price": 4990.0,
+          "list_price": 6000.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "272887",
+          "ean": "7791843005002",
+          "product_name": "Vino Tinto Los Haroldos Malbec 750 Ml.",
+          "price": 6690.0,
+          "list_price": 8077.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "64269",
+          "ean": "7790480089765",
+          "product_name": "Whisky Criadores 1 Lt.",
+          "price": 10990.0,
+          "list_price": 13200.0,
+          "discount_pct": 17,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313471",
+          "ean": "7791203001231",
+          "product_name": "Vino Malbec Luigi Bosca 750 Ml.",
+          "price": 15990.0,
+          "list_price": 19100.0,
+          "discount_pct": 16,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313472",
+          "ean": "7791203001248",
+          "product_name": "Vino Cabernet Sauvignon Luigi Bosca 750 Ml.",
+          "price": 15990.0,
+          "list_price": 19100.0,
+          "discount_pct": 16,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "312822",
+          "ean": "7798074869311",
+          "product_name": "Vino tinto malbec Salentein Numina 750 Ml.",
+          "price": 18490.0,
+          "list_price": 21900.0,
+          "discount_pct": 16,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "308205",
+          "ean": "7790070651068",
+          "product_name": "Vino Malbec Ruca Malen 750 Ml.",
+          "price": 10790.0,
+          "list_price": 12900.0,
+          "discount_pct": 16,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "306988",
+          "ean": "7798074865153",
+          "product_name": "Vino Blend Malbec Killka 750 Ml.",
+          "price": 8590.0,
+          "list_price": 10100.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "306987",
+          "ean": "7798074865191",
+          "product_name": "Vino Malbec Killka 750 Ml.",
+          "price": 8590.0,
+          "list_price": 10100.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314938",
+          "ean": "7790415129122",
+          "product_name": "Vino Tinto Malbec Escorihuela Gascon 750 Ml.",
+          "price": 10990.0,
+          "list_price": 13000.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "311539",
+          "ean": "7798123970098",
+          "product_name": "Vino Tinto Malbec Perdices 750 Ml.",
+          "price": 10590.0,
+          "list_price": 12445.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "311386",
+          "ean": "7798074865818",
+          "product_name": "Vino Tinto Cabernet Killka 750 Ml.",
+          "price": 8590.0,
+          "list_price": 10100.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "180597",
+          "ean": "7790070760920",
+          "product_name": "Vino Malbec Don Nicanor 750 Ml.",
+          "price": 18990.0,
+          "list_price": 22250.0,
+          "discount_pct": 15,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "311936",
+          "ean": "7798353194653",
+          "product_name": "Vino Tinto Malbec Cordero con Piel de Lobo 750 Ml.",
+          "price": 5650.0,
+          "list_price": 6600.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "295414",
+          "ean": "7798074864675",
+          "product_name": "Vino Malbec Portillo 750 Ml.",
+          "price": 5990.0,
+          "list_price": 6990.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "27745",
+          "ean": "7793653231619",
+          "product_name": "Fernet Forte Plus Fernando 1 Lt.",
+          "price": 1590.0,
+          "list_price": 1850.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "306990",
+          "ean": "7798074865313",
+          "product_name": "Vino Salentein Reserva Malbec 750 Ml.",
+          "price": 13490.0,
+          "list_price": 15700.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "295416",
+          "ean": "7798074864774",
+          "product_name": "Vino Suavignon Blanco Portillo 750 Ml.",
+          "price": 5990.0,
+          "list_price": 6990.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "295415",
+          "ean": "7798074864798",
+          "product_name": "Vino Cabernet Sauvignon Portillo 750 Ml.",
+          "price": 5990.0,
+          "list_price": 6990.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "180719",
+          "ean": "7790336020720",
+          "product_name": "Vino Tinto Vasco Viejo 750 Ml.",
+          "price": 3550.0,
+          "list_price": 4150.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "900003",
+          "ean": "7798123970432",
+          "product_name": "Vino Pinot Noir Reserva Las Perdices 750 Ml.",
+          "price": 16290.0,
+          "list_price": 18995.0,
+          "discount_pct": 14,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314940",
+          "ean": "7790415128729",
+          "product_name": "Vino Tinto Malbec Familia Gascon 750 Ml.",
+          "price": 8420.0,
+          "list_price": 9700.0,
+          "discount_pct": 13,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313474",
+          "ean": "7791203003396",
+          "product_name": "Vino Blanco Sweet Viognier La Linda 750 Ml.",
+          "price": 9990.0,
+          "list_price": 11500.0,
+          "discount_pct": 13,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "313473",
+          "ean": "7791203003341",
+          "product_name": "Vino Malbec La Linda 750 Ml.",
+          "price": 9990.0,
+          "list_price": 11500.0,
+          "discount_pct": 13,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "314939",
+          "ean": "7790415127777",
+          "product_name": "Vino Malbec Familia Gascon 750 Ml.",
+          "price": 7190.0,
+          "list_price": 8200.0,
+          "discount_pct": 12,
+          "badges": [],
+          "is_new": true
+        },
+        {
+          "product_id": "180717",
+          "ean": "7790336030507",
+          "product_name": "Vino Malbec Lopez 750 Ml.",
+          "price": 4990.0,
+          "list_price": 5700.0,
+          "discount_pct": 12,
+          "badges": [],
+          "is_new": true
+        },
         {
           "product_id": "309156",
           "ean": "7792798014750",
@@ -5463,11 +6281,11 @@
           "is_new": false
         },
         {
-          "product_id": "271686",
-          "ean": "7790290101527",
-          "product_name": "Vodka Sernova Wild Berries 700 Ml.",
-          "price": 7500.0,
-          "list_price": 15000.0,
+          "product_id": "298743",
+          "ean": "7797942007206",
+          "product_name": "Vino Malbec Edición Estiba Finca Natalia 750 Ml.",
+          "price": 2470.0,
+          "list_price": 4940.0,
           "discount_pct": 50,
           "badges": [],
           "is_new": false
@@ -5478,16 +6296,6 @@
           "product_name": "Vino Cabernet Sauvignon Dadá Art 750 ml.",
           "price": 3996.0,
           "list_price": 7992.0,
-          "discount_pct": 50,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "314467",
-          "ean": "7790290101824",
-          "product_name": "Vodka Ice Pop Sernova 700 Ml.",
-          "price": 7500.0,
-          "list_price": 15000.0,
           "discount_pct": 50,
           "badges": [],
           "is_new": false
@@ -5513,16 +6321,6 @@
           "is_new": false
         },
         {
-          "product_id": "298743",
-          "ean": "7797942007206",
-          "product_name": "Vino Malbec Edición Estiba Finca Natalia 750 Ml.",
-          "price": 2470.0,
-          "list_price": 4940.0,
-          "discount_pct": 50,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "259733",
           "ean": "7798141877362",
           "product_name": "Vino Eugenio Bustos Malbec 750 Ml.",
@@ -5533,11 +6331,11 @@
           "is_new": false
         },
         {
-          "product_id": "314471",
-          "ean": "7790290101787",
-          "product_name": "Vodka Candy Glow Serno 700 Ml.",
-          "price": 7500.0,
-          "list_price": 15000.0,
+          "product_id": "310079",
+          "ean": "7790762754138",
+          "product_name": "Vino Cabernet Sauvignon El Cazador 750 Ml.",
+          "price": 3384.0,
+          "list_price": 6767.0,
           "discount_pct": 50,
           "badges": [],
           "is_new": false
@@ -5593,16 +6391,6 @@
           "is_new": false
         },
         {
-          "product_id": "310079",
-          "ean": "7790762754138",
-          "product_name": "Vino Cabernet Sauvignon El Cazador 750 Ml.",
-          "price": 3384.0,
-          "list_price": 6767.0,
-          "discount_pct": 50,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "314148",
           "ean": "7798383430028",
           "product_name": "Agua Con Gas Yerba Frutos Rojos Yaci 355 Ml.",
@@ -5643,32 +6431,12 @@
           "is_new": false
         },
         {
-          "product_id": "310697",
-          "ean": "7792798015344",
-          "product_name": "Cerveza 0.0 Corona 473 Ml.",
-          "price": 1937.0,
-          "list_price": 3700.0,
-          "discount_pct": 48,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "165252",
           "ean": "7791250801563",
           "product_name": "Bitter Citric Grapefruit & Lime Smirnoff 473 Ml.",
           "price": 2190.0,
           "list_price": 4173.0,
           "discount_pct": 48,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "292426",
-          "ean": "7790290101510",
-          "product_name": "Vodka Sernova 700 Ml.",
-          "price": 7500.0,
-          "list_price": 13500.0,
-          "discount_pct": 44,
           "badges": [],
           "is_new": false
         },
@@ -5773,16 +6541,6 @@
           "is_new": false
         },
         {
-          "product_id": "100319",
-          "ean": "7790240098969",
-          "product_name": "Vino Tinto Malbec Origen Trapiche 750 Ml.",
-          "price": 5149.0,
-          "list_price": 8581.0,
-          "discount_pct": 40,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "300602",
           "ean": "7792410529198",
           "product_name": "Vodka Wyborowa 700 Ml.",
@@ -5798,6 +6556,16 @@
           "product_name": "Vino Dada Lata Sweet 355 Ml.",
           "price": 2266.0,
           "list_price": 3776.0,
+          "discount_pct": 40,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "100319",
+          "ean": "7790240098969",
+          "product_name": "Vino Tinto Malbec Origen Trapiche 750 Ml.",
+          "price": 5149.0,
+          "list_price": 8581.0,
           "discount_pct": 40,
           "badges": [],
           "is_new": false
@@ -5873,16 +6641,6 @@
           "is_new": false
         },
         {
-          "product_id": "114263",
-          "ean": "7799155000876",
-          "product_name": "Agua Sin Gas Pomelo Vds Levite 2,25 Lt.",
-          "price": 2600.0,
-          "list_price": 4000.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "45480",
           "ean": "7791813828464",
           "product_name": "Gaseosa Cola Black Pepsi 2 Lt.",
@@ -5946,6 +6704,16 @@
           "product_id": "151052",
           "ean": "7799155000333",
           "product_name": "Agua Sin Gas Manzana Vds Levite 2,25 Lt.",
+          "price": 2600.0,
+          "list_price": 4000.0,
+          "discount_pct": 35,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "114263",
+          "ean": "7799155000876",
+          "product_name": "Agua Sin Gas Pomelo Vds Levite 2,25 Lt.",
           "price": 2600.0,
           "list_price": 4000.0,
           "discount_pct": 35,
@@ -6073,16 +6841,6 @@
           "is_new": false
         },
         {
-          "product_id": "302264",
-          "ean": "7792798015443",
-          "product_name": "Cerveza Pure Gold Stella Artois 330 Ml.",
-          "price": 2899.0,
-          "list_price": 4460.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "291169",
           "ean": "7798091030299",
           "product_name": "Cerveza Honey Lata Antares 473 Ml.",
@@ -6098,6 +6856,16 @@
           "product_name": "Cerveza Rubia Salta Cautiva en lata 473 Ml.",
           "price": 2288.0,
           "list_price": 3520.0,
+          "discount_pct": 35,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "302264",
+          "ean": "7792798015443",
+          "product_name": "Cerveza Pure Gold Stella Artois 330 Ml.",
+          "price": 2899.0,
+          "list_price": 4460.0,
           "discount_pct": 35,
           "badges": [],
           "is_new": false
@@ -6143,16 +6911,6 @@
           "is_new": false
         },
         {
-          "product_id": "313147",
-          "ean": "7790895651571",
-          "product_name": "Combo Gaseosas Regular Y Zero Coca Cola 3,5 Lt.",
-          "price": 7345.0,
-          "list_price": 11300.0,
-          "discount_pct": 35,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "313146",
           "ean": "7790895650048",
           "product_name": "Combo Gaseosas Coca Cola Zero 1,75Lt & Lima Limon Sprite 1,75 Lt.",
@@ -6188,6 +6946,16 @@
           "product_name": "Agua Sin Gas Naranja Vds Levite 1,5 Lt.",
           "price": 2177.5,
           "list_price": 3350.0,
+          "discount_pct": 35,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "313147",
+          "ean": "7790895651571",
+          "product_name": "Combo Gaseosas Regular Y Zero Coca Cola 3,5 Lt.",
+          "price": 7345.0,
+          "list_price": 11300.0,
           "discount_pct": 35,
           "badges": [],
           "is_new": false
@@ -6253,16 +7021,6 @@
           "is_new": false
         },
         {
-          "product_id": "181247",
-          "ean": "7798065730033",
-          "product_name": "Agua Mineral sin Gas Sierra de los Padres 2 Lts.",
-          "price": 1400.0,
-          "list_price": 2100.0,
-          "discount_pct": 33,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "78445",
           "ean": "7792799000097",
           "product_name": "Agua Mineral sin Gas Eco de los Andes 2 Lts.",
@@ -6283,21 +7041,21 @@
           "is_new": false
         },
         {
-          "product_id": "77504",
-          "ean": "7790984000037",
-          "product_name": "Vino Blanco Pico De Oro 1 Lt.",
-          "price": 1678.0,
-          "list_price": 2397.0,
+          "product_id": "306992",
+          "ean": "7798108834445",
+          "product_name": "Vino Criolla Callia 750 Ml.",
+          "price": 4200.0,
+          "list_price": 6000.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
         },
         {
-          "product_id": "295825",
-          "ean": "7790290008291",
-          "product_name": "Vermouth Bianco Carpano 950 Ml.",
-          "price": 7420.0,
-          "list_price": 10600.0,
+          "product_id": "77504",
+          "ean": "7790984000037",
+          "product_name": "Vino Blanco Pico De Oro 1 Lt.",
+          "price": 1678.0,
+          "list_price": 2397.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6323,11 +7081,11 @@
           "is_new": false
         },
         {
-          "product_id": "306992",
-          "ean": "7798108834445",
-          "product_name": "Vino Criolla Callia 750 Ml.",
-          "price": 4200.0,
-          "list_price": 6000.0,
+          "product_id": "307322",
+          "ean": "7791843025987",
+          "product_name": "Vino Malbec Y Sauvignon Hermanos 750 Ml.",
+          "price": 5943.0,
+          "list_price": 8490.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6348,6 +7106,26 @@
           "product_name": "Vino Cabernet Sauvignon Colon 750 Ml.",
           "price": 3703.0,
           "list_price": 5290.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "298744",
+          "ean": "7797942007213",
+          "product_name": "Vino Cabernet Edicion Estiba Finca Natalia 750 Ml.",
+          "price": 3458.0,
+          "list_price": 4940.0,
+          "discount_pct": 30,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "295825",
+          "ean": "7790290008291",
+          "product_name": "Vermouth Bianco Carpano 950 Ml.",
+          "price": 7420.0,
+          "list_price": 10600.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6413,9 +7191,9 @@
           "is_new": false
         },
         {
-          "product_id": "307322",
-          "ean": "7791843025987",
-          "product_name": "Vino Malbec Y Sauvignon Hermanos 750 Ml.",
+          "product_id": "307321",
+          "ean": "7791843025963",
+          "product_name": "Vino Malbec Torrontes Hermanos Tormenta Rayo 750 Ml.",
           "price": 5943.0,
           "list_price": 8490.0,
           "discount_pct": 30,
@@ -6423,11 +7201,11 @@
           "is_new": false
         },
         {
-          "product_id": "307321",
-          "ean": "7791843025963",
-          "product_name": "Vino Malbec Torrontes Hermanos Tormenta Rayo 750 Ml.",
-          "price": 5943.0,
-          "list_price": 8490.0,
+          "product_id": "300736",
+          "ean": "7792319972699",
+          "product_name": "Vino Rosado Merlot Mil Rosas 750 Ml.",
+          "price": 4193.0,
+          "list_price": 5990.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6453,11 +7231,11 @@
           "is_new": false
         },
         {
-          "product_id": "298744",
-          "ean": "7797942007213",
-          "product_name": "Vino Cabernet Edicion Estiba Finca Natalia 750 Ml.",
-          "price": 3458.0,
-          "list_price": 4940.0,
+          "product_id": "295302",
+          "ean": "7798081661533",
+          "product_name": "Vino La Celia Reserva Rose 750 Cc.",
+          "price": 7553.0,
+          "list_price": 10790.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6488,16 +7266,6 @@
           "product_name": "Vino Rosado Pico De Oro 1 Lt.",
           "price": 1678.0,
           "list_price": 2397.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "301761",
-          "ean": "7790154008801",
-          "product_name": "Vodka Lima Shooter 355 Ml.",
-          "price": 1463.0,
-          "list_price": 2090.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6558,26 +7326,6 @@
           "product_name": "Vino Malbec Medalla 750 Ml.",
           "price": 15869.0,
           "list_price": 22670.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "300736",
-          "ean": "7792319972699",
-          "product_name": "Vino Rosado Merlot Mil Rosas 750 Ml.",
-          "price": 4193.0,
-          "list_price": 5990.0,
-          "discount_pct": 30,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "295302",
-          "ean": "7798081661533",
-          "product_name": "Vino La Celia Reserva Rose 750 Cc.",
-          "price": 7553.0,
-          "list_price": 10790.0,
           "discount_pct": 30,
           "badges": [],
           "is_new": false
@@ -6693,36 +7441,6 @@
           "is_new": false
         },
         {
-          "product_id": "142748",
-          "ean": "7791200200781",
-          "product_name": "Aperitivo Campari Bitter 750 ml.",
-          "price": 11925.0,
-          "list_price": 15900.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "279760",
-          "ean": "7891136057029",
-          "product_name": "Aperitivo Aperol 750 Ml.",
-          "price": 11925.0,
-          "list_price": 15900.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "271685",
-          "ean": "7790290101459",
-          "product_name": "Aperitivo Fernet Vittone Speciale 750 Ml.",
-          "price": 5390.0,
-          "list_price": 7200.0,
-          "discount_pct": 25,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "174749",
           "ean": "7790950001969",
           "product_name": "Aperitivo Amargo Obrero 950 Ml.",
@@ -6803,22 +7521,22 @@
           "is_new": false
         },
         {
-          "product_id": "313289",
-          "ean": "7794450008275",
-          "product_name": "Vino Tinto Malbec Angelica Zapata Catena Zapata 75O Ml.",
-          "price": 35300.0,
-          "list_price": 46100.0,
-          "discount_pct": 23,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "900004",
           "ean": "7794450088710",
           "product_name": "Vino Pinot Noir Alamos 750 Ml.",
           "price": 9190.0,
           "list_price": 11885.0,
           "discount_pct": 23,
+          "badges": [],
+          "is_new": false
+        },
+        {
+          "product_id": "306689",
+          "ean": "7790950147926",
+          "product_name": "Gancia Cero 473 Ml.",
+          "price": 2490.0,
+          "list_price": 3210.0,
+          "discount_pct": 22,
           "badges": [],
           "is_new": false
         },
@@ -6848,16 +7566,6 @@
           "product_name": "Cerveza Quilmes Cristal en Lata 473 ml.",
           "price": 2190.0,
           "list_price": 2800.0,
-          "discount_pct": 22,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "306689",
-          "ean": "7790950147926",
-          "product_name": "Gancia Cero 473 Ml.",
-          "price": 2490.0,
-          "list_price": 3210.0,
           "discount_pct": 22,
           "badges": [],
           "is_new": false
@@ -7003,16 +7711,6 @@
           "is_new": false
         },
         {
-          "product_id": "138824",
-          "ean": "7790950133325",
-          "product_name": "Amargo Terma Serrano Cero Azúcares 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "76560",
           "ean": "7791813421382",
           "product_name": "Gaseosa Con Gas Pomelo Paso de Los Toros 1,5 Lt.",
@@ -7023,31 +7721,11 @@
           "is_new": false
         },
         {
-          "product_id": "55468",
-          "ean": "7790950133288",
-          "product_name": "Amargo Terma Limón Cero 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "45479",
           "ean": "7791813777403",
           "product_name": "Gaseosa Lima Limon 7up  Lt.",
           "price": 3640.0,
           "list_price": 4550.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "306413",
-          "ean": "7790950003444",
-          "product_name": "Amargo Limón Tres Torres 1,5 Lt.",
-          "price": 1425.0,
-          "list_price": 1780.0,
           "discount_pct": 20,
           "badges": [],
           "is_new": false
@@ -7073,51 +7751,11 @@
           "is_new": false
         },
         {
-          "product_id": "225228",
-          "ean": "7790950133257",
-          "product_name": "Amargo Terma Pomelo 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "205368",
           "ean": "7792170052271",
           "product_name": "Isotónica Gatorade Manzana Botella 750 Ml.",
           "price": 2000.0,
           "list_price": 2500.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "194750",
-          "ean": "7790950003420",
-          "product_name": "Amargo Serrano Tres Torres 1,5 Lt.",
-          "price": 1425.0,
-          "list_price": 1780.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "174748",
-          "ean": "7790950128468",
-          "product_name": "Amargo Terma Pomelo Rosado 1,75 Lt.",
-          "price": 2999.0,
-          "list_price": 3745.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "174747",
-          "ean": "7790950128444",
-          "product_name": "Amargo Terma Serrano 1,75 Lt.",
-          "price": 2999.0,
-          "list_price": 3745.0,
           "discount_pct": 20,
           "badges": [],
           "is_new": false
@@ -7173,26 +7811,6 @@
           "is_new": false
         },
         {
-          "product_id": "120351",
-          "ean": "7790950139273",
-          "product_name": "Bebida Amargo Citrus Terma 1,75 Lt.",
-          "price": 2999.0,
-          "list_price": 3745.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "53569",
-          "ean": "7790950133271",
-          "product_name": "Amargo Terma Limón 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "51593",
           "ean": "7791813888413",
           "product_name": "Gaseosa Cola Regular Pepsi 1,5 Lt.",
@@ -7218,26 +7836,6 @@
           "product_name": "Bebida Con Sales Mora Zero Gatorade 400 Ml.",
           "price": 1280.0,
           "list_price": 1600.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "309506",
-          "ean": "7790950143393",
-          "product_name": "Amargo Sabor Citrus Tres Torres 1,5 Ml.",
-          "price": 1425.0,
-          "list_price": 1780.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "277342",
-          "ean": "7790950141610",
-          "product_name": "Amargo Terma Pomelo Rosado 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
           "discount_pct": 20,
           "badges": [],
           "is_new": false
@@ -7273,16 +7871,6 @@
           "is_new": false
         },
         {
-          "product_id": "55469",
-          "ean": "7790950133332",
-          "product_name": "Amargo Terma Cuyano 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
           "product_id": "313781",
           "ean": "7791813421412",
           "product_name": "Gaseosa Pomelo Paso de los Toros 2 Lt.",
@@ -7308,16 +7896,6 @@
           "product_name": "Aperitivo Rosato Ramazzotti 700 Ml.",
           "price": 9990.0,
           "list_price": 12471.0,
-          "discount_pct": 20,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "227723",
-          "ean": "7790950133356",
-          "product_name": "Amargo Patagonia Terma X 1,35 Lt.",
-          "price": 2570.0,
-          "list_price": 3210.0,
           "discount_pct": 20,
           "badges": [],
           "is_new": false
@@ -7358,16 +7936,6 @@
           "product_name": "Jugo En Polvo Mix Frutal Rinde Uno 5 Gr.",
           "price": 350.0,
           "list_price": 430.0,
-          "discount_pct": 19,
-          "badges": [],
-          "is_new": false
-        },
-        {
-          "product_id": "27745",
-          "ean": "7793653231619",
-          "product_name": "Fernet Forte Plus Fernando 1 Lt.",
-          "price": 1490.0,
-          "list_price": 1850.0,
           "discount_pct": 19,
           "badges": [],
           "is_new": false
@@ -7545,7 +8113,7 @@
     {
       "title": "Ofertas fin de semana | 31.12 al 03.01",
       "pdf_url": "https://www.vital.com.ar/wp-content/uploads/folletos/2026/12/120820.pdf",
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "Ofertas de semana | 28.12 al 03.01",
